@@ -1,0 +1,15 @@
+# Node modules
+node_modules
+.DS_Store
+
+# Env files (secrets, never commit)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Build output
+backend/dist
+frontend/.next
